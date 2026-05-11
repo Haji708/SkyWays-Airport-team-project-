@@ -1,0 +1,1 @@
+Please compile MainApp via your terminal or use the run.bat(Windows only) in case Run.jar does not work.
